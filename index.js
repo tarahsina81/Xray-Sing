@@ -11,7 +11,7 @@ const CONFIG = {
     UUID: process.env.UUID || '9afd1229-b893-40c1-84dd-51e7ce204913',
     FILE_PATH: process.env.FILE_PATH || '/tmp/.cache',
     SUB_PATH: process.env.SUB_PATH || 'sub',
-    PORT: process.env.SERVER_PORT || process.env.PORT || 3000,
+    PORT: process.env.SERVER_PORT || process.env.PORT || 8080,
     NAME: process.env.NAME || 'vless',
     
     // CDN settings
